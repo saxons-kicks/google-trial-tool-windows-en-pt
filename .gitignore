@@ -1,2 +1,6 @@
 # Binário descompactado do frida-server (mantido frida-server.zip no repositório)
 frida-server
+
+
+# Forge Workbench private local context (appended)
+.forge-workbench/
